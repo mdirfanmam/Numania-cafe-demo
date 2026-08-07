@@ -7,5 +7,18 @@ h2 {
   color: yellow;}
 p {
   font-size: 20px;}
+ body  {
+   background-color: #f5f5dc;
+   font-family: arial.sans-serif;}
+h1{
+  color: farkred;
+  text-akign: center;}
+h2{
+  color: green;}
+p{
+  color: blue;}
+img{
+  border-radius: 10px;}
+  
   
   
