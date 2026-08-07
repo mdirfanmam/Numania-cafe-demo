@@ -1,6 +1,6 @@
 body {
   background-color: maroon;
-  text: white;}
+  color: white;}
 h1 {
   text-align: center;}
 h2 {
@@ -11,8 +11,8 @@ p {
    background-color: #f5f5dc;
    font-family: arial.sans-serif;}
 h1{
-  color: farkred;
-  text-akign: center;}
+  color: darkred;
+  text-align: center;}
 h2{
   color: green;}
 p{
