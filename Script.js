@@ -1,1 +1,1 @@
-alert("wellcome to numania cafe!");
+alert("welcome to Numania cafe!");
