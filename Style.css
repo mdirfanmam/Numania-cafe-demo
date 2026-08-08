@@ -1,24 +1,26 @@
 body {
   background-color: maroon;
-  color: white;}
+  color: white;
+font-family: arial. sans-serif;
+}
+
+
 h1 {
-  text-align: center;}
+  color: white;
+  text-align: center;
+}
 h2 {
-  color: yellow;}
+  color: yellow;
+}
 p {
-  font-size: 20px;}
- body  {
-   background-color: #f5f5dc;
-   font-family: arial.sans-serif;}
-h1{
-  color: darkred;
-  text-align: center;}
-h2{
-  color: green;}
-p{
-  color: blue;}
-img{
-  border-radius: 10px;}
+  font-size: 20px;
+  color: white;
+}
+ 
+img {
+  border-radius: 10px;
+  width: 300px;
+}
   
   
   
